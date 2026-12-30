@@ -1,0 +1,5 @@
+s=open("demo.txt",mode='r+')
+s.write('bye bye')
+s.seek(0)
+print(s.read())
+s.close()

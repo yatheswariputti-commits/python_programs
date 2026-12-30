@@ -1,0 +1,22 @@
+'''
+s={}
+print(type(s))
+'''
+'''
+s={1,9,8}
+print(type(s))
+'''
+'''
+s={1,9,8,7,3}
+#s.pop()
+# s.update({1,3,56,55})
+#s.add(123)
+s.remove(8)
+print(s)
+'''
+set1={1,2,3}
+set2={1,2,3,4,5}
+#print(set1.union(set2))
+#print(set1.intersection(set2))
+#print(set2.issubset(set1))
+print(set2.issuperset(set1))
